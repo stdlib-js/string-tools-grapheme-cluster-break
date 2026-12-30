@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-24)
+## Unreleased (2026-12-30)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17312](https://github.com/stdlib-js/stdlib/issues/17312)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - **fix:** avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313) _(by Aniket Rana, Mara Averick)_
 -   [`fe7c274`](https://github.com/stdlib-js/stdlib/commit/fe7c2746799f98c42a15f5ab2240676bb9b5987d) - **docs:** fix errors and inconsistencies in `@stdlib/string` TypeScript declarations [(#12390)](https:-/github.com/stdlib-js/stdlib/pull/12390) _(by Philipp Burckhardt, Athan Reines)_
 
 </details>
@@ -24,9 +47,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Aniket Rana
 -   Athan Reines
+-   Mara Averick
 -   Philipp Burckhardt
 
 </section>
